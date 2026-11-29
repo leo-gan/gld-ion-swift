@@ -1,6 +1,6 @@
 # gld-ion-swift
 
-[Serialization](https://leo-gan.github.io/serialization/) is the hub for the theory, the history, and the benchmarks.
+>[Serialization](https://leo-gan.github.io/serialization/) is the hub for the theory, the history, and the benchmarks.
 
 A from-scratch Amazon Ion implementation for Swift.
 The runtime and the code generator are Swift. They do not wrap, link, or vendor
