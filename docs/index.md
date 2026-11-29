@@ -1,5 +1,7 @@
 # gld-ion-swift
 
+>[Serialization](https://leo-gan.github.io/serialization/) is the hub for the theory, the history, and the benchmarks.
+
 gld-ion-swift is an [Amazon Ion](https://amazon-ion.github.io/ion-docs/) serializer
 written in Swift. The runtime and the code generator are Swift. They do not
 wrap ion-c, ion-java, ion-swift, or any other C, C++, or Rust Ion library.
